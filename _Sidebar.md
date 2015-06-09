@@ -2,6 +2,6 @@
 
 Initialize
 
-* [yeoman](./yeoman)
-* [bower-requirejs](./bower-requirejs)
-
+* [yeoman](./yeoman setting)
+* [bower-requirejs](./bower-requirejs setting)
+* [usemin](./usemin setting)
