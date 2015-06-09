@@ -10,3 +10,5 @@ package.json에서 grunt-usemin 버전을 0.1.13 으로 고쳐쓴다.
 
 다시 인스톨 하면 완성.
 
+이쯤되면 generator를 하나 새로 만드는것도 좋을 것 같다.
+
