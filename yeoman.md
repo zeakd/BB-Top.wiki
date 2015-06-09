@@ -11,6 +11,8 @@
 이는 웹어플리케이션으로 생각되어서 루트폴더는 app이 된다.
 
 
+### 사용
+
 	yo backbone:model 모델이름 
 	yo backbone:collection 컬렉션이름
 	yo backbone:router 라우터이름
