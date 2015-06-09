@@ -1,0 +1,14 @@
+bower를 사용할 경우 자동으로 html 하단에 < script >로 의존성을 추가해주지만 requirejs를 사용할 경우 오토매틱하게 추가되지 않는다.  이 설정을 [bower-requirejs](https://github.com/yeoman/bower-requirejs)가 해준다. (얘도 yeoman이 만들었다.)
+
+	$npm install bower-requirejs -g 
+	
+글로벌 설치 후에 .bowerrc 파일에서 bower hoking을 설정한다.
+```
+{
+  "scripts": {
+    "postinstall": "bower-requirejs -c path/to/config.js"
+  }
+}
+```
+
+링크참조.
