@@ -1,5 +1,5 @@
 Initialize
 
-* yo backbone
-* bower-requirejs
+* [yeoman](./yeoman)
+* [bower-requirejs](./bower-requirejs)
 
